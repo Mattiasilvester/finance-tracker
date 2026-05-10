@@ -1,0 +1,6 @@
+{
+  "name": "finance-tracker",
+  "scripts": {
+    "build": "echo 'no build needed'"
+  }
+}
